@@ -1,0 +1,52 @@
+module ApocBRMedalhas
+{
+    item NemesisSuit
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Nemesis,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 85,
+        BiteDefense = 90,
+        BulletDefense = 85,
+        CanHaveHoles = false,
+    }
+
+    item MrXSuit
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_MrX,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 80,
+        BiteDefense = 90,
+        BulletDefense = 80,
+        CanHaveHoles = false,
+    }
+
+    craftRecipe ApocBRMedalhasRepairBossSuit
+    {
+        timedAction = SewingCloth,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = AnySurfaceCraft,
+        category = Repair,
+        OnCreate = ApocBRMedalhas_RepairBossSuit,
+        inputs
+        {
+            item 1 [ApocBRMedalhas.NemesisSuit;ApocBRMedalhas.MrXSuit;ApocBRMedalhas.PyramidHeadSwordSkin;ApocBRMedalhas.BubbleHeadNurseSkin;ApocBRMedalhas.SilentHill3NurseSkin;ApocBRMedalhas.LyingFigureSkin;ApocBRMedalhas.MannequinSkin;ApocBRMedalhas.CloserSkin;ApocBRMedalhas.SlurperSkin;ApocBRMedalhas.InsaneCancerSkin;ApocBRMedalhas.ScraperSkin;ApocBRMedalhas.Cosplay_giyuu;ApocBRMedalhas.Cosplay_lady_hunk_reaper;ApocBRMedalhas.Cosplay_nezuko;ApocBRMedalhas.Cosplay_re4r_ada;ApocBRMedalhas.Cosplay_ada_wong;ApocBRMedalhas.Cosplay_claire;ApocBRMedalhas.Cosplay_daryl;ApocBRMedalhas.Cosplay_jill_retribution;ApocBRMedalhas.Cosplay_jill_suit;ApocBRMedalhas.Cosplay_joel;ApocBRMedalhas.Cosplay_lady_hunk_mask;ApocBRMedalhas.Cosplay_lady_hunk_mask_leggings;ApocBRMedalhas.Cosplay_lady_hunk_no_mask;ApocBRMedalhas.Cosplay_lady_hunk_no_mask_leggings;ApocBRMedalhas.Cosplay_leon;ApocBRMedalhas.Cosplay_leon_rpd;ApocBRMedalhas.Cosplay_negan;ApocBRMedalhas.Cosplay_piers_nivans;ApocBRMedalhas.Cosplay_power;ApocBRMedalhas.Cosplay_quiet;ApocBRMedalhas.Cosplay_re3_jill;ApocBRMedalhas.Cosplay_re4_leon;ApocBRMedalhas.Cosplay_re5_chris;ApocBRMedalhas.Cosplay_rick_grimes;ApocBRMedalhas.Cosplay_suit2b;ApocBRMedalhas.Cosplay_alanwake;ApocBRMedalhas.Cosplay_carlos;ApocBRMedalhas.Cosplay_helga;ApocBRMedalhas.Cosplay_tifa;ApocBRMedalhas.Cosplay_john_wick;ApocBRMedalhas.Cosplay_lala;ApocBRMedalhas.Cosplay_re2_hunk;ApocBRMedalhas.Cosplay_sherry;ApocBRMedalhas.Cosplay_price;ApocBRMedalhas.Cosplay_voymastina_girls_frontline;ApocBRMedalhas.Cosplay_suomi_girls_frontline;ApocBRMedalhas.Cosplay_speedstar_girls_frontline;ApocBRMedalhas.Cosplay_pa15_girls_frontline;ApocBRMedalhas.Cosplay_astral_luminous_girls_frontline;ApocBRMedalhas.Cosplay_klukai_girls_frontline;ApocBRMedalhas.Cosplay_aa12_girls_frontline;ApocBRMedalhas.Cosplay_nagant_girls_frontline;ApocBRMedalhas.Cosplay_lenna_girls_frontline] mode:keep flags[IsDamaged;IsNotWorn;AllowDestroyedItem],
+            item 1 tags[base:sewingneedle] mode:keep,
+            item 1 [Base.Thread] mode:destroy flags[IsFull;ItemCount],
+            item 25 [Base.LeatherStrips] mode:destroy flags[ItemCount],
+        }
+        outputs
+        {
+        }
+    }
+}

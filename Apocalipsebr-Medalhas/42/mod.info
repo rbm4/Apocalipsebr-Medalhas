@@ -1,0 +1,8 @@
+id=ApocalipseBRMedalhas
+modversion=0.1.0
+name=ApocalipseBR - Medalhas
+description=Gameplay changes and custom content supporting the medals system on the ApocalipseBR server.
+poster=poster.png
+versionMin=42.13
+icon=icon.png
+author=ApocalipseBR

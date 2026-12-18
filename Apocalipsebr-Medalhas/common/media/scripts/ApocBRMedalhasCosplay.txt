@@ -1,0 +1,604 @@
+module ApocBRMedalhas
+{
+    item Cosplay_giyuu
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_giyuu,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_lady_hunk_reaper
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_lady_hunk_reaper,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_nezuko
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_nezuko,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_re4r_ada
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_re4r_ada,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_ada_wong
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_ada_wong,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_claire
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_claire,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_daryl
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_daryl,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_jill_retribution
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_jill_retribution,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_jill_suit
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_jill_suit,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_joel
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_joel,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_lady_hunk_mask
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_lady_hunk_mask,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_lady_hunk_mask_leggings
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_lady_hunk_mask_leggings,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_lady_hunk_no_mask
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_lady_hunk_no_mask,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_lady_hunk_no_mask_leggings
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_lady_hunk_no_mask_leggings,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_leon
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_leon,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_leon_rpd
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_leon_rpd,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_negan
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_negan,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_piers_nivans
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_piers_nivans,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_power
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_power,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_quiet
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_quiet,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_re3_jill
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_re3_jill,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_re4_leon
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_re4_leon,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_re5_chris
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_re5_chris,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_rick_grimes
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_rick_grimes,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_suit2b
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_suit2b,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_alanwake
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_alanwake,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_carlos
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_carlos,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_helga
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_helga,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_tifa
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_tifa,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_john_wick
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_john_wick,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_lala
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_lala,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_re2_hunk
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_re2_hunk,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_sherry
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_sherry,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_price
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_price,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_voymastina_girls_frontline
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_voymastina_girls_frontline,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_suomi_girls_frontline
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_suomi_girls_frontline,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_speedstar_girls_frontline
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_speedstar_girls_frontline,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_pa15_girls_frontline
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_pa15_girls_frontline,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_astral_luminous_girls_frontline
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_astral_luminous_girls_frontline,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_klukai_girls_frontline
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_klukai_girls_frontline,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_aa12_girls_frontline
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_aa12_girls_frontline,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_nagant_girls_frontline
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_nagant_girls_frontline,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item Cosplay_lenna_girls_frontline
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = ApocBRMedalhas_BossSuit,
+        ClothingItem = ApocBRMedalhas_Cosplay_lenna_girls_frontline,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 3,
+        ScratchDefense = 85,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "$schema": "https://raw.githubusercontent.com/Konijima/project-zomboid-studio/master/pzstudio.schema.json",
+    "title": "Apocalipsebr-Medalhas",
+    "authors": [],
+    "workshop": {
+        "visibility": "unlisted",
+        "id": 3849894285,
+        "tags": [
+            "Build 42"
+        ],
+        "title": "Apocalipsebr-Medalhas"
+    },
+    "mods": {
+        "Apocalipsebr-Medalhas": {
+            "name": "Apocalipsebr-Medalhas",
+            "description": "",
+            "poster": "poster.png",
+            "icon": "icon.png",
+            "build": {
+                "modInfo": "auto-if-missing"
+            }
+        }
+    },
+    "excludes": []
+}

@@ -1,0 +1,128 @@
+module ApocBRMedalhas
+{
+    item PyramidHeadSwordSkin
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = Hazmatsuit,
+        ClothingItem = ApocBRMedalhas_PyramidHeadSwordSkin,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 80,
+        BiteDefense = 80,
+        CanHaveHoles = false,
+    }
+
+    item BubbleHeadNurseSkin
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = Hazmatsuit,
+        ClothingItem = ApocBRMedalhas_BubbleHeadNurseSkin,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 65,
+        BiteDefense = 65,
+        CanHaveHoles = false,
+    }
+
+    item SilentHill3NurseSkin
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = Hazmatsuit,
+        ClothingItem = ApocBRMedalhas_SilentHill3NurseSkin,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 63,
+        BiteDefense = 63,
+        CanHaveHoles = false,
+    }
+
+    item LyingFigureSkin
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = Hazmatsuit,
+        ClothingItem = ApocBRMedalhas_LyingFigureSkin,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 60,
+        BiteDefense = 60,
+        CanHaveHoles = false,
+    }
+
+    item MannequinSkin
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = Hazmatsuit,
+        ClothingItem = ApocBRMedalhas_MannequinSkin,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 66,
+        BiteDefense = 66,
+        CanHaveHoles = false,
+    }
+
+    item CloserSkin
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = Hazmatsuit,
+        ClothingItem = ApocBRMedalhas_CloserSkin,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 75,
+        BiteDefense = 75,
+        CanHaveHoles = false,
+    }
+
+    item SlurperSkin
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = Hazmatsuit,
+        ClothingItem = ApocBRMedalhas_SlurperSkin,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 68,
+        BiteDefense = 68,
+        CanHaveHoles = false,
+    }
+
+    item InsaneCancerSkin
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = Hazmatsuit,
+        ClothingItem = ApocBRMedalhas_InsaneCancerSkin,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 78,
+        BiteDefense = 78,
+        CanHaveHoles = false,
+    }
+
+    item ScraperSkin
+    {
+        DisplayCategory = ProtectiveGear,
+        ItemType = base:clothing,
+        Icon = Hazmatsuit,
+        ClothingItem = ApocBRMedalhas_ScraperSkin,
+        BodyLocation = base:fullsuithead,
+        BloodLocation = Trousers;Jumper;Head;Neck;Hands;Shoes,
+        Weight = 5,
+        ScratchDefense = 72,
+        BiteDefense = 72,
+        CanHaveHoles = false,
+    }
+}
